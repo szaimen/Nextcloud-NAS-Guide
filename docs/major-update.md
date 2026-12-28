@@ -43,6 +43,7 @@ If at least the first point release is out and you've checked that all apps have
 1. Create a Backup before updating ([instructions](./manual-backup))<br/>
 (Although the update is already tested, it could fail, you never know! So better to create a current backup!)<br/>
 (The update script itself will create a backup on its own but better to be double-safe.)
+1. Make sure that your system drive has enough free space. The update needs about 900 MB of additional free space while it is running, because the old and the new Nextcloud version exist side by side for a short time.
 
 ### Execution
 1. Run over CLI:
@@ -67,7 +68,11 @@ After a successful update, you should consider updating Nextclouds mimetype data
 ---
 
 :::info failed updates
-If the update has failed for you, you can easily restore your system from the backup that you've just created by following these steps: [click here](./restore-system)
+If the update stops before the old Nextcloud version was replaced, the old version will automatically run again and you will get a notification that the update failed. In this case, fix the reported problem (e.g. not enough free space) and run the update again.
+
+If the update stops after that, Nextcloud will show its maintenance page and you will get a mail with the steps to finish the update by hand (only if you've configured [SMTP Mail](./smtp-mail)).
+
+If this doesn't help, you can easily restore your system from the backup that you've just created by following these steps: [click here](./restore-system)
 :::
 
 <!--

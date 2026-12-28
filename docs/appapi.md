@@ -28,8 +28,8 @@ External Apps - especially the AI apps - are quite demanding. Each app runs in i
     ```
 1. Choose `Nextcloud Configuration` -> `AppAPI`
 1. Choose to install/reinstall AppAPI
-1. If Docker is not installed on your server yet, confirm that it should get installed now
 1. Choose `HaRP` as deployment method
+1. If Docker is not installed on your server yet, confirm that it should get installed now
 1. Confirm the summary that gets shown
 1. When asked if you want to test the Deploy Daemon, choose `yes` (recommended). The test downloads a small test app, starts it, checks the communication with Nextcloud and removes it again afterwards. The first run can take 1-2 minutes because the Docker image needs to be downloaded.
 1. Wait until it reports that AppAPI was successfully configured
