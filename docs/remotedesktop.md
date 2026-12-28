@@ -13,7 +13,7 @@ It allows to use graphical tools directly on your server like viewing files from
     ```
 1. Choose `Remotedesktop`
 1. Choose to install Remotedesktop
-1. Choose to install the `Gnome Desktop`
+1. Choose to install the `Xfce desktop`
 1. Wait until everything is installed
 1. Now, you should see a menu with available recommended programs. Just press `[ENTER]` to **install all** of them.
 1. Wait until everything is installed (you need to confirm that you want to install `MakeMKV` and `OnlyOffice` manually)

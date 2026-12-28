@@ -25,7 +25,7 @@ It can happen that you need to restore some files from a backup. This is especia
     This is useful if you just want to inspect some files from backup or restore some files from the backup. If you need to restore complete folders, folder sync makes more sense. See below.
     1. **Copy and paste** or type into the terminal: 
         ```shell
-        xhost +si:localuser:root && sudo nautilus /tmp/borg
+        xhost +si:localuser:root && sudo nautilus /run/borg
         ```
     1. Now, after entering your password, you should see the file manager with all available backup archives 
     1. You are now free to navigate through them, **open files and restore** them from the backup to the original directory (You can open a second file manager window by pressing `[CTRL] + [n]` which makes it easier to copy files/folders between different locations)
@@ -39,7 +39,7 @@ It can happen that you need to restore some files from a backup. This is especia
         xhost +si:localuser:root && sudo grsync
         ```
     1. Now, after entering your password, you should see Grsync which is a graphical User Interface for rsync - a Linux sync tool.
-    1. First, select your source directory by typing `/tmp/borg/` into the first input box and clicking on `Open` (next to the 1st input field). You will now see all available archives and should select a specific folder inside an archive. An example would look like this: `/tmp/borg/YYYYMMdd_hhmmss-NcVM-mnt-data-directory/mnt/data/subfolder`. Make sure that after choosing the folder, you enter a slash `/` at the end of the source directory, so that you sync the content of this folder and not the folder itself. This example would need look like this: `/tmp/borg/YYYYMMdd_hhmmss-NcVM-mnt-data-directory/mnt/data/subfolder/`.
+    1. First, select your source directory by typing `/run/borg/` into the first input box and clicking on `Open` (next to the 1st input field). You will now see all available archives and should select a specific folder inside an archive. An example would look like this: `/run/borg/YYYYMMdd_hhmmss-NcVM-mnt-data-directory/mnt/data/subfolder`. Make sure that after choosing the folder, you enter a slash `/` at the end of the source directory, so that you sync the content of this folder and not the folder itself. This example would need look like this: `/run/borg/YYYYMMdd_hhmmss-NcVM-mnt-data-directory/mnt/data/subfolder/`.
     1. Now, select your destination directory by typing `/mnt/data/` (or any other path) into the second input box and clicking on `Open` (next to the 2nd input field). Then you can select a subfolder that you want to sync. One example is: `/mnt/data/subfolder`.
     1. Now adjust the rsync settings to fit your sync usecase. For restoring the complete source directory into the destination directory, the following options are recommended to be enabled (all other options should be disabled):
         - ☑ Preserve Time
